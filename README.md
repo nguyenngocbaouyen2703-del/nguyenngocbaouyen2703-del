@@ -22,7 +22,7 @@ I enjoy building end-to-end systems where **mechanics, embedded hardware, Python
 | **[`ANN-fashion`](https://github.com/nguyenngocbaouyen2703-del/ANN-fashion)** | `Python` · `ONNX` · `CustomTkinter` | Complete | Fashion-MNIST ANN (88.70% acc) & Quick, Draw! × Fashion-MNIST CNN exported to ONNX with desktop drawing app |
 | **[`Face-Recognition-`](https://github.com/nguyenngocbaouyen2703-del/Face-Recognition-)** | `TensorFlow` · `Keras` · `CNN` | Complete | Multi-class CNN face recognition model (25 classes, 128×128 RGB) with data augmentation |
 | **[`CNN-`](https://github.com/nguyenngocbaouyen2703-del/CNN-)** | `MobileNetV2` · `OpenCV` | Complete | Computer vision experiments: Oxford 17 Flowers, Vietnamese Food, Banknotes, and Palmistry |
-| **[`python-game-project`](https://github.com/nguyenngocbaouyen2703-del/python-game-project)** | `Python` · `OOP` | Uploading | Interactive Python game project focusing on modular architecture and gameplay loop |
+| **[`python-game-project`](https://github.com/nguyenngocbaouyen2703-del/python-game-project)** | `Python` · `Pygame` | Documented | Dino Bubble Shooter: hexagonal grid, DFS flood-fill & cluster drop, wall-reflection aiming, VFX & persistent audio/scores |
 
 <details>
 <summary><b>More Coursework & Experiments</b></summary>
